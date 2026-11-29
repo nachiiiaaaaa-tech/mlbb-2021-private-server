@@ -1,0 +1,12 @@
+{
+  "name": "mlbb-2021-server",
+  "version": "1.0.0",
+  "description": "Experimental game backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
